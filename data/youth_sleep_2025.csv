@@ -1,0 +1,5 @@
+survey,year,indicator,population,sex,value,unit
+KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours
+KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours
+KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,male,28.3,percent
+KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,female,16.9,percent
