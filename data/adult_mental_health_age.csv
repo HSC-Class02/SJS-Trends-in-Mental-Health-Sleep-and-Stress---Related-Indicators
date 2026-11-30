@@ -1,91 +1,121 @@
-survey,year,indicator,age_group,sex,value_percent,standard_error_percent,unit,source_note
-KNHANES,2016,stress_perception,19-29,all,32.8,2,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,19-29,all,37.9,2.1,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,19-29,all,35.7,2,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,19-29,all,35.1,1.8,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,19-29,all,34.9,2.1,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,19-29,all,30,2,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,19-29,all,29.9,2.3,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,19-29,all,31.9,2.1,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,19-29,all,30.3,1.8,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,19-29,all,20,1.8,percent,2025 preliminary results table
-KNHANES,2016,stress_perception,30-39,all,37.7,1.6,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,30-39,all,36,1.8,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,30-39,all,34.3,2.2,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,30-39,all,38.8,2.2,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,30-39,all,40.2,2,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,30-39,all,36.6,2.3,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,30-39,all,33.5,1.9,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,30-39,all,35.2,1.8,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,30-39,all,34.7,2.1,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,30-39,all,24.8,1.7,percent,2025 preliminary results table
-KNHANES,2016,stress_perception,40-49,all,28.4,1.4,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,40-49,all,27.5,1.3,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,40-49,all,28.1,1.5,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,40-49,all,31.1,1.6,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,40-49,all,32.3,1.6,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,40-49,all,31.3,1.7,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,40-49,all,33.8,1.9,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,40-49,all,27.2,1.5,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,40-49,all,35.1,1.7,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,40-49,all,21.3,1.4,percent,2025 preliminary results table
-KNHANES,2016,stress_perception,50-59,all,24.5,1.7,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,50-59,all,26.5,1.5,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,50-59,all,22.8,1.4,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,50-59,all,25,1.6,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,50-59,all,26.9,1.6,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,50-59,all,21.6,1.5,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,50-59,all,22.7,2.1,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,50-59,all,26.4,1.4,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,50-59,all,25.2,1.5,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,50-59,all,16.4,1.3,percent,2025 preliminary results table
-KNHANES,2016,stress_perception,60-69,all,20.7,1.3,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,60-69,all,20.9,1.5,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,60-69,all,21.3,1.4,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,60-69,all,19.2,1.3,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,60-69,all,19,1.4,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,60-69,all,18.7,1.2,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,60-69,all,16.9,1.4,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,60-69,all,17.4,1.2,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,60-69,all,15.8,1.1,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,60-69,all,10,1,percent,2025 preliminary results table
-KNHANES,2016,stress_perception,70+,all,16.6,1.3,percent,2025 preliminary results table
-KNHANES,2017,stress_perception,70+,all,21.4,1.6,percent,2025 preliminary results table
-KNHANES,2018,stress_perception,70+,all,16.8,1.4,percent,2025 preliminary results table
-KNHANES,2019,stress_perception,70+,all,17.5,1.4,percent,2025 preliminary results table
-KNHANES,2020,stress_perception,70+,all,16.1,1.3,percent,2025 preliminary results table
-KNHANES,2021,stress_perception,70+,all,18.2,1.3,percent,2025 preliminary results table
-KNHANES,2022,stress_perception,70+,all,14.4,1.3,percent,2025 preliminary results table
-KNHANES,2023,stress_perception,70+,all,14.9,1.1,percent,2025 preliminary results table
-KNHANES,2024,stress_perception,70+,all,13.4,1.1,percent,2025 preliminary results table
-KNHANES,2025,stress_perception,70+,all,8.7,0.9,percent,2025 preliminary results table
-KNHANES,2017,depressive_mood_experience,19-29,all,13.5,1.2,percent,reported years only
-KNHANES,2019,depressive_mood_experience,19-29,all,13,1.5,percent,reported years only
-KNHANES,2021,depressive_mood_experience,19-29,all,11.7,1.3,percent,reported years only
-KNHANES,2023,depressive_mood_experience,19-29,all,16.3,1.6,percent,reported years only
-KNHANES,2025,depressive_mood_experience,19-29,all,7.7,1.2,percent,reported years only
-KNHANES,2017,depressive_mood_experience,30-39,all,9.1,1.2,percent,reported years only
-KNHANES,2019,depressive_mood_experience,30-39,all,7.4,1,percent,reported years only
-KNHANES,2021,depressive_mood_experience,30-39,all,12.8,1.6,percent,reported years only
-KNHANES,2023,depressive_mood_experience,30-39,all,11.6,1.4,percent,reported years only
-KNHANES,2025,depressive_mood_experience,30-39,all,9.4,1.2,percent,reported years only
-KNHANES,2017,depressive_mood_experience,40-49,all,7.8,0.9,percent,reported years only
-KNHANES,2019,depressive_mood_experience,40-49,all,8.9,1,percent,reported years only
-KNHANES,2021,depressive_mood_experience,40-49,all,10.2,1.2,percent,reported years only
-KNHANES,2023,depressive_mood_experience,40-49,all,8.9,1,percent,reported years only
-KNHANES,2025,depressive_mood_experience,40-49,all,6.8,0.9,percent,reported years only
-KNHANES,2017,depressive_mood_experience,50-59,all,11,1.1,percent,reported years only
-KNHANES,2019,depressive_mood_experience,50-59,all,10.6,1.2,percent,reported years only
-KNHANES,2021,depressive_mood_experience,50-59,all,8.3,1,percent,reported years only
-KNHANES,2023,depressive_mood_experience,50-59,all,10.2,1.1,percent,reported years only
-KNHANES,2025,depressive_mood_experience,50-59,all,6.4,1.1,percent,reported years only
-KNHANES,2017,depressive_mood_experience,60-69,all,14.7,1.4,percent,reported years only
-KNHANES,2019,depressive_mood_experience,60-69,all,11,1,percent,reported years only
-KNHANES,2021,depressive_mood_experience,60-69,all,11.9,1.1,percent,reported years only
-KNHANES,2023,depressive_mood_experience,60-69,all,9.5,0.9,percent,reported years only
-KNHANES,2025,depressive_mood_experience,60-69,all,5.5,0.7,percent,reported years only
-KNHANES,2017,depressive_mood_experience,70+,all,17.3,1.4,percent,reported years only
-KNHANES,2019,depressive_mood_experience,70+,all,13.1,1.1,percent,reported years only
-KNHANES,2021,depressive_mood_experience,70+,all,13.6,1.1,percent,reported years only
-KNHANES,2023,depressive_mood_experience,70+,all,10.7,1.2,percent,reported years only
-KNHANES,2025,depressive_mood_experience,70+,all,6.5,1,percent,reported years only
+survey,year,indicator,age_group,sex,value_percent,unit,source_url,notes
+KNHANES,2015,stress_perception,19-29,all,36.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,19-29,all,32.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,19-29,all,37.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,19-29,all,35.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,19-29,all,35.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,19-29,all,34.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,19-29,all,30,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,19-29,all,29.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,19-29,all,31.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,19-29,all,30.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2015,stress_perception,30-39,all,38.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,30-39,all,37.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,30-39,all,36,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,30-39,all,34.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,30-39,all,38.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,30-39,all,40.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,30-39,all,36.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,30-39,all,33.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,30-39,all,35.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,30-39,all,34.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2015,stress_perception,40-49,all,28.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,40-49,all,28.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,40-49,all,27.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,40-49,all,28.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,40-49,all,31.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,40-49,all,32.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,40-49,all,31.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,40-49,all,33.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,40-49,all,27.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,40-49,all,35.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2015,stress_perception,50-59,all,26.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,50-59,all,24.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,50-59,all,26.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,50-59,all,22.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,50-59,all,25,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,50-59,all,26.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,50-59,all,21.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,50-59,all,22.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,50-59,all,26.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,50-59,all,25.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2015,stress_perception,60-69,all,20,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,60-69,all,20.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,60-69,all,20.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,60-69,all,21.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,60-69,all,19.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,60-69,all,19,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,60-69,all,18.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,60-69,all,16.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,60-69,all,17.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,60-69,all,15.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2015,stress_perception,70+,all,18.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2016,stress_perception,70+,all,16.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2017,stress_perception,70+,all,21.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2018,stress_perception,70+,all,16.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2019,stress_perception,70+,all,17.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2020,stress_perception,70+,all,16.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2021,stress_perception,70+,all,18.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2022,stress_perception,70+,all,14.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2023,stress_perception,70+,all,14.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2024,stress_perception,70+,all,13.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,age-specific crude rate
+KNHANES,2009,depressive_mood_experience,19-29,all,13.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,19-29,all,11.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,19-29,all,13.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,19-29,all,9.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,19-29,all,10.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,19-29,all,14.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,19-29,all,13.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,19-29,all,13,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,19-29,all,11.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,19-29,all,16.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,30-39,all,11.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,30-39,all,9.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,30-39,all,11.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,30-39,all,10.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,30-39,all,7.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,30-39,all,10.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,30-39,all,9.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,30-39,all,7.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,30-39,all,12.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,30-39,all,11.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,40-49,all,13.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,40-49,all,11,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,40-49,all,11.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,40-49,all,12.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,40-49,all,8.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,40-49,all,10.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,40-49,all,7.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,40-49,all,8.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,40-49,all,10.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,40-49,all,8.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,50-59,all,17.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,50-59,all,16.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,50-59,all,15.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,50-59,all,15,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,50-59,all,13.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,50-59,all,13.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,50-59,all,11,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,50-59,all,10.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,50-59,all,8.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,50-59,all,10.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,60-69,all,17.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,60-69,all,15.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,60-69,all,15,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,60-69,all,15.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,60-69,all,12.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,60-69,all,18.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,60-69,all,14.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,60-69,all,11,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,60-69,all,11.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,60-69,all,9.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,70+,all,21.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,70+,all,16.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,70+,all,15.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,70+,all,17.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,70+,all,16.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,70+,all,15.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,70+,all,17.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,70+,all,13.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,70+,all,13.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,70+,all,10.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,age-specific crude rate; biennial rotation from 2013
