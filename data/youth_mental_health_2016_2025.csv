@@ -1,41 +1,81 @@
-survey,year,indicator,school_population,sex,value_percent,unit
-KYRBS,2016,stress,middle_and_high_school_students,male,30.5,percent
-KYRBS,2017,stress,middle_and_high_school_students,male,30.4,percent
-KYRBS,2018,stress,middle_and_high_school_students,male,32,percent
-KYRBS,2019,stress,middle_and_high_school_students,male,31.7,percent
-KYRBS,2020,stress,middle_and_high_school_students,male,28.1,percent
-KYRBS,2021,stress,middle_and_high_school_students,male,32.3,percent
-KYRBS,2022,stress,middle_and_high_school_students,male,36,percent
-KYRBS,2023,stress,middle_and_high_school_students,male,30.8,percent
-KYRBS,2024,stress,middle_and_high_school_students,male,35.2,percent
-KYRBS,2025,stress,middle_and_high_school_students,male,32.9,percent
-KYRBS,2016,depression,middle_and_high_school_students,male,20.9,percent
-KYRBS,2017,depression,middle_and_high_school_students,male,20.3,percent
-KYRBS,2018,depression,middle_and_high_school_students,male,21.1,percent
-KYRBS,2019,depression,middle_and_high_school_students,male,22.2,percent
-KYRBS,2020,depression,middle_and_high_school_students,male,20.1,percent
-KYRBS,2021,depression,middle_and_high_school_students,male,22.4,percent
-KYRBS,2022,depression,middle_and_high_school_students,male,24.2,percent
-KYRBS,2023,depression,middle_and_high_school_students,male,21.4,percent
-KYRBS,2024,depression,middle_and_high_school_students,male,23.1,percent
-KYRBS,2025,depression,middle_and_high_school_students,male,21.7,percent
-KYRBS,2016,stress,middle_and_high_school_students,female,44.9,percent
-KYRBS,2017,stress,middle_and_high_school_students,female,44.6,percent
-KYRBS,2018,stress,middle_and_high_school_students,female,49.5,percent
-KYRBS,2019,stress,middle_and_high_school_students,female,48.8,percent
-KYRBS,2020,stress,middle_and_high_school_students,female,40.7,percent
-KYRBS,2021,stress,middle_and_high_school_students,female,45.6,percent
-KYRBS,2022,stress,middle_and_high_school_students,female,47,percent
-KYRBS,2023,stress,middle_and_high_school_students,female,44.2,percent
-KYRBS,2024,stress,middle_and_high_school_students,female,49.9,percent
-KYRBS,2025,stress,middle_and_high_school_students,female,50.3,percent
-KYRBS,2016,depression,middle_and_high_school_students,female,30.5,percent
-KYRBS,2017,depression,middle_and_high_school_students,female,30.3,percent
-KYRBS,2018,depression,middle_and_high_school_students,female,33.6,percent
-KYRBS,2019,depression,middle_and_high_school_students,female,34.6,percent
-KYRBS,2020,depression,middle_and_high_school_students,female,30.7,percent
-KYRBS,2021,depression,middle_and_high_school_students,female,31.4,percent
-KYRBS,2022,depression,middle_and_high_school_students,female,33.5,percent
-KYRBS,2023,depression,middle_and_high_school_students,female,30.9,percent
-KYRBS,2024,depression,middle_and_high_school_students,female,32.5,percent
-KYRBS,2025,depression,middle_and_high_school_students,female,29.9,percent
+survey,year,indicator,school_level,sex,value_percent,unit,source_url,definition
+KYRBS,2016,stress_perception,middle,male,28.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2017,stress_perception,middle,male,28,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2018,stress_perception,middle,male,29.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2019,stress_perception,middle,male,29.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2020,stress_perception,middle,male,24.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2021,stress_perception,middle,male,31.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2022,stress_perception,middle,male,35.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2023,stress_perception,middle,male,31,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2024,stress_perception,middle,male,34.3,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2025,stress_perception,middle,male,32.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2016,depressive_mood_experience,middle,male,18.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2017,depressive_mood_experience,middle,male,18.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2018,depressive_mood_experience,middle,male,19,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2019,depressive_mood_experience,middle,male,20.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2020,depressive_mood_experience,middle,male,17.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2021,depressive_mood_experience,middle,male,21.7,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2022,depressive_mood_experience,middle,male,23.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2023,depressive_mood_experience,middle,male,21.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2024,depressive_mood_experience,middle,male,22.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2025,depressive_mood_experience,middle,male,22,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2016,stress_perception,middle,female,39.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2017,stress_perception,middle,female,40.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2018,stress_perception,middle,female,45,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2019,stress_perception,middle,female,45.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2020,stress_perception,middle,female,36.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2021,stress_perception,middle,female,41.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2022,stress_perception,middle,female,44.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2023,stress_perception,middle,female,43.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2024,stress_perception,middle,female,48.7,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2025,stress_perception,middle,female,47.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2016,depressive_mood_experience,middle,female,27.7,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2017,depressive_mood_experience,middle,female,28.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2018,depressive_mood_experience,middle,female,31.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2019,depressive_mood_experience,middle,female,34.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2020,depressive_mood_experience,middle,female,28.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2021,depressive_mood_experience,middle,female,30.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2022,depressive_mood_experience,middle,female,33.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2023,depressive_mood_experience,middle,female,31.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2024,depressive_mood_experience,middle,female,33.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2025,depressive_mood_experience,middle,female,30.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2016,stress_perception,high,male,32.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2017,stress_perception,high,male,32.3,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2018,stress_perception,high,male,34.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2019,stress_perception,high,male,34.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2020,stress_perception,high,male,31.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2021,stress_perception,high,male,33.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2022,stress_perception,high,male,36.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2023,stress_perception,high,male,30.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2024,stress_perception,high,male,36.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2025,stress_perception,high,male,32.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2016,depressive_mood_experience,high,male,23.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2017,depressive_mood_experience,high,male,21.7,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2018,depressive_mood_experience,high,male,22.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2019,depressive_mood_experience,high,male,24.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2020,depressive_mood_experience,high,male,22.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2021,depressive_mood_experience,high,male,23.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2022,depressive_mood_experience,high,male,25.3,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2023,depressive_mood_experience,high,male,21.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2024,depressive_mood_experience,high,male,23.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2025,depressive_mood_experience,high,male,21.4,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2016,stress_perception,high,female,49.3,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2017,stress_perception,high,female,47.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2018,stress_perception,high,female,53.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2019,stress_perception,high,female,51.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2020,stress_perception,high,female,45.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2021,stress_perception,high,female,49.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2022,stress_perception,high,female,49.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2023,stress_perception,high,female,45.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2024,stress_perception,high,female,51.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2025,stress_perception,high,female,53,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,평상시 스트레스를 대단히 많이 또는 많이 느끼는 분율
+KYRBS,2016,depressive_mood_experience,high,female,32.9,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2017,depressive_mood_experience,high,female,31.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2018,depressive_mood_experience,high,female,35,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2019,depressive_mood_experience,high,female,35.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2020,depressive_mood_experience,high,female,33,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2021,depressive_mood_experience,high,female,32.5,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2022,depressive_mood_experience,high,female,33.6,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2023,depressive_mood_experience,high,female,30.2,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2024,depressive_mood_experience,high,female,31.8,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
+KYRBS,2025,depressive_mood_experience,high,female,29.1,percent,https://www.kdca.go.kr/yhs/yhshmpg/result/mainStatsGraph.do,최근 12개월 동안 2주 내내 일상생활을 중단할 정도로 슬프거나 절망감을 느낀 분율
