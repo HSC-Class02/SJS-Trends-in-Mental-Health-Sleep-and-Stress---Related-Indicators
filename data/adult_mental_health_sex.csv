@@ -1,0 +1,41 @@
+survey,year,indicator,sex,value_percent,unit,source_url,notes
+KNHANES,2015,stress_perception,male,28.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2016,stress_perception,male,27,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2017,stress_perception,male,27.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2018,stress_perception,male,24.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2019,stress_perception,male,27.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2020,stress_perception,male,27.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2021,stress_perception,male,24.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2022,stress_perception,male,23.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2023,stress_perception,male,24.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2024,stress_perception,male,23.3,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2015,stress_perception,female,30.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2016,stress_perception,female,28.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2017,stress_perception,female,30.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2018,stress_perception,female,29.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2019,stress_perception,female,29.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2020,stress_perception,female,30.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2021,stress_perception,female,28.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2022,stress_perception,female,27.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2023,stress_perception,female,27.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2024,stress_perception,female,28.6,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0056&period=N&stts_cd=F005601,sex-specific rate
+KNHANES,2009,depressive_mood_experience,male,10.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,male,8.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,male,10.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,male,9.1,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,male,6.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,male,9.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,male,9.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,male,8.2,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,male,8.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,male,8.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2009,depressive_mood_experience,female,19.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2010,depressive_mood_experience,female,17.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2011,depressive_mood_experience,female,16.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2012,depressive_mood_experience,female,16.5,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2013,depressive_mood_experience,female,14.4,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2015,depressive_mood_experience,female,16.8,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2017,depressive_mood_experience,female,13.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2019,depressive_mood_experience,female,12.9,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2021,depressive_mood_experience,female,14,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
+KNHANES,2023,depressive_mood_experience,female,13.7,percent,https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0057&period=N&stts_cd=F005701,sex-specific rate; biennial rotation from 2013
