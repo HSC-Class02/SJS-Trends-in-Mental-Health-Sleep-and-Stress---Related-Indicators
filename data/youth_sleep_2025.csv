@@ -1,5 +1,63 @@
-survey,year,indicator,population,sex,value,unit
-KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours
-KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours
-KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,male,28.3,percent
-KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,female,16.9,percent
+survey,year,indicator,school_population,sex,value,unit,source_url,notes
+KYRBS,2007,weekday_average_sleep_duration,middle_and_high_school_students,all,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2008,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2009,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2010,weekday_average_sleep_duration,middle_and_high_school_students,all,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2011,weekday_average_sleep_duration,middle_and_high_school_students,all,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2012,weekday_average_sleep_duration,middle_and_high_school_students,all,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2013,weekday_average_sleep_duration,middle_and_high_school_students,all,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2014,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2015,weekday_average_sleep_duration,middle_and_high_school_students,all,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2016,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2017,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2018,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2019,weekday_average_sleep_duration,middle_and_high_school_students,all,6.3,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2020,weekday_average_sleep_duration,middle_and_high_school_students,all,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2021,weekday_average_sleep_duration,middle_and_high_school_students,all,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2022,weekday_average_sleep_duration,middle_and_high_school_students,all,6.1,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2023,weekday_average_sleep_duration,middle_and_high_school_students,all,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2024,weekday_average_sleep_duration,middle_and_high_school_students,all,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2007,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2008,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2009,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2010,weekday_average_sleep_duration,middle_and_high_school_students,male,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2011,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2012,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2013,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2014,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2015,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2016,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2017,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2018,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2019,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2020,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2021,weekday_average_sleep_duration,middle_and_high_school_students,male,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2022,weekday_average_sleep_duration,middle_and_high_school_students,male,6.4,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2023,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2024,weekday_average_sleep_duration,middle_and_high_school_students,male,6.5,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2007,weekday_average_sleep_duration,middle_and_high_school_students,female,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2008,weekday_average_sleep_duration,middle_and_high_school_students,female,6.1,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2009,weekday_average_sleep_duration,middle_and_high_school_students,female,6.1,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2010,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2011,weekday_average_sleep_duration,middle_and_high_school_students,female,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2012,weekday_average_sleep_duration,middle_and_high_school_students,female,6.1,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2013,weekday_average_sleep_duration,middle_and_high_school_students,female,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2014,weekday_average_sleep_duration,middle_and_high_school_students,female,6.1,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2015,weekday_average_sleep_duration,middle_and_high_school_students,female,6.2,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2016,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2017,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2018,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2019,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2020,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2021,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2022,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2023,weekday_average_sleep_duration,middle_and_high_school_students,female,6,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2024,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours,https://mods.go.kr/boardDownload.es?bid=11477&list_no=438884&seq=4,지난주 주중 월-금 평균 수면시간
+KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,male,6.6,hours,https://www.kdca.go.kr/kdca/2847/subview.do,2025 주요결과 발표
+KYRBS,2025,weekday_average_sleep_duration,middle_and_high_school_students,female,5.9,hours,https://www.kdca.go.kr/kdca/2847/subview.do,2025 주요결과 발표
+KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,male,28.3,percent,https://www.kdca.go.kr/kdca/2847/subview.do,주관적 수면충족률
+KYRBS,2025,subjective_sleep_sufficiency,middle_and_high_school_students,female,16.9,percent,https://www.kdca.go.kr/kdca/2847/subview.do,주관적 수면충족률
+KYRBS,2025,weekday_smartphone_use_duration,middle_and_high_school_students,male,253.9,minutes,https://www.kdca.go.kr/kdca/2847/subview.do,주중 스마트폰 사용시간
+KYRBS,2025,weekday_smartphone_use_duration,middle_and_high_school_students,female,293.2,minutes,https://www.kdca.go.kr/kdca/2847/subview.do,주중 스마트폰 사용시간
+KYRBS,2025,weekend_smartphone_use_duration,middle_and_high_school_students,male,363.6,minutes,https://www.kdca.go.kr/kdca/2847/subview.do,주말 스마트폰 사용시간
+KYRBS,2025,weekend_smartphone_use_duration,middle_and_high_school_students,female,424.0,minutes,https://www.kdca.go.kr/kdca/2847/subview.do,주말 스마트폰 사용시간
