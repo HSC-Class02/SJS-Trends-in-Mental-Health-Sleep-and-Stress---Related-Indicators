@@ -1,5 +1,9 @@
 # 정신건강·수면·스트레스 지표 현황
 
+[![GitHub 저장소](https://img.shields.io/badge/GitHub-저장소_바로가기-181717?style=for-the-badge&logo=github)](https://github.com/HSC-Class02/SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators)
+[![웹 대시보드](https://img.shields.io/badge/웹_대시보드-바로가기-2563eb?style=for-the-badge)](https://hsc-class02.github.io/SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators/)
+
+
 [![보고서형 대시보드](https://img.shields.io/badge/보고서형_요약-열기-475569?style=for-the-badge)](./reports/analysis.md)
 [![인터랙티브 대시보드](https://img.shields.io/badge/인터랙티브_대시보드-바로가기-2563eb?style=for-the-badge)](./index.html)
 
