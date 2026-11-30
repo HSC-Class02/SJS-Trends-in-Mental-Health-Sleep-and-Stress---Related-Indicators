@@ -1,0 +1,91 @@
+survey,year,indicator,age_group,sex,value_percent,standard_error_percent,unit,source_note
+KNHANES,2016,stress_perception,19-29,all,32.8,2,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,19-29,all,37.9,2.1,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,19-29,all,35.7,2,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,19-29,all,35.1,1.8,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,19-29,all,34.9,2.1,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,19-29,all,30,2,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,19-29,all,29.9,2.3,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,19-29,all,31.9,2.1,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,19-29,all,30.3,1.8,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,19-29,all,20,1.8,percent,2025 preliminary results table
+KNHANES,2016,stress_perception,30-39,all,37.7,1.6,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,30-39,all,36,1.8,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,30-39,all,34.3,2.2,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,30-39,all,38.8,2.2,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,30-39,all,40.2,2,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,30-39,all,36.6,2.3,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,30-39,all,33.5,1.9,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,30-39,all,35.2,1.8,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,30-39,all,34.7,2.1,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,30-39,all,24.8,1.7,percent,2025 preliminary results table
+KNHANES,2016,stress_perception,40-49,all,28.4,1.4,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,40-49,all,27.5,1.3,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,40-49,all,28.1,1.5,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,40-49,all,31.1,1.6,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,40-49,all,32.3,1.6,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,40-49,all,31.3,1.7,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,40-49,all,33.8,1.9,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,40-49,all,27.2,1.5,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,40-49,all,35.1,1.7,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,40-49,all,21.3,1.4,percent,2025 preliminary results table
+KNHANES,2016,stress_perception,50-59,all,24.5,1.7,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,50-59,all,26.5,1.5,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,50-59,all,22.8,1.4,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,50-59,all,25,1.6,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,50-59,all,26.9,1.6,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,50-59,all,21.6,1.5,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,50-59,all,22.7,2.1,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,50-59,all,26.4,1.4,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,50-59,all,25.2,1.5,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,50-59,all,16.4,1.3,percent,2025 preliminary results table
+KNHANES,2016,stress_perception,60-69,all,20.7,1.3,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,60-69,all,20.9,1.5,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,60-69,all,21.3,1.4,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,60-69,all,19.2,1.3,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,60-69,all,19,1.4,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,60-69,all,18.7,1.2,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,60-69,all,16.9,1.4,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,60-69,all,17.4,1.2,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,60-69,all,15.8,1.1,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,60-69,all,10,1,percent,2025 preliminary results table
+KNHANES,2016,stress_perception,70+,all,16.6,1.3,percent,2025 preliminary results table
+KNHANES,2017,stress_perception,70+,all,21.4,1.6,percent,2025 preliminary results table
+KNHANES,2018,stress_perception,70+,all,16.8,1.4,percent,2025 preliminary results table
+KNHANES,2019,stress_perception,70+,all,17.5,1.4,percent,2025 preliminary results table
+KNHANES,2020,stress_perception,70+,all,16.1,1.3,percent,2025 preliminary results table
+KNHANES,2021,stress_perception,70+,all,18.2,1.3,percent,2025 preliminary results table
+KNHANES,2022,stress_perception,70+,all,14.4,1.3,percent,2025 preliminary results table
+KNHANES,2023,stress_perception,70+,all,14.9,1.1,percent,2025 preliminary results table
+KNHANES,2024,stress_perception,70+,all,13.4,1.1,percent,2025 preliminary results table
+KNHANES,2025,stress_perception,70+,all,8.7,0.9,percent,2025 preliminary results table
+KNHANES,2017,depressive_mood_experience,19-29,all,13.5,1.2,percent,reported years only
+KNHANES,2019,depressive_mood_experience,19-29,all,13,1.5,percent,reported years only
+KNHANES,2021,depressive_mood_experience,19-29,all,11.7,1.3,percent,reported years only
+KNHANES,2023,depressive_mood_experience,19-29,all,16.3,1.6,percent,reported years only
+KNHANES,2025,depressive_mood_experience,19-29,all,7.7,1.2,percent,reported years only
+KNHANES,2017,depressive_mood_experience,30-39,all,9.1,1.2,percent,reported years only
+KNHANES,2019,depressive_mood_experience,30-39,all,7.4,1,percent,reported years only
+KNHANES,2021,depressive_mood_experience,30-39,all,12.8,1.6,percent,reported years only
+KNHANES,2023,depressive_mood_experience,30-39,all,11.6,1.4,percent,reported years only
+KNHANES,2025,depressive_mood_experience,30-39,all,9.4,1.2,percent,reported years only
+KNHANES,2017,depressive_mood_experience,40-49,all,7.8,0.9,percent,reported years only
+KNHANES,2019,depressive_mood_experience,40-49,all,8.9,1,percent,reported years only
+KNHANES,2021,depressive_mood_experience,40-49,all,10.2,1.2,percent,reported years only
+KNHANES,2023,depressive_mood_experience,40-49,all,8.9,1,percent,reported years only
+KNHANES,2025,depressive_mood_experience,40-49,all,6.8,0.9,percent,reported years only
+KNHANES,2017,depressive_mood_experience,50-59,all,11,1.1,percent,reported years only
+KNHANES,2019,depressive_mood_experience,50-59,all,10.6,1.2,percent,reported years only
+KNHANES,2021,depressive_mood_experience,50-59,all,8.3,1,percent,reported years only
+KNHANES,2023,depressive_mood_experience,50-59,all,10.2,1.1,percent,reported years only
+KNHANES,2025,depressive_mood_experience,50-59,all,6.4,1.1,percent,reported years only
+KNHANES,2017,depressive_mood_experience,60-69,all,14.7,1.4,percent,reported years only
+KNHANES,2019,depressive_mood_experience,60-69,all,11,1,percent,reported years only
+KNHANES,2021,depressive_mood_experience,60-69,all,11.9,1.1,percent,reported years only
+KNHANES,2023,depressive_mood_experience,60-69,all,9.5,0.9,percent,reported years only
+KNHANES,2025,depressive_mood_experience,60-69,all,5.5,0.7,percent,reported years only
+KNHANES,2017,depressive_mood_experience,70+,all,17.3,1.4,percent,reported years only
+KNHANES,2019,depressive_mood_experience,70+,all,13.1,1.1,percent,reported years only
+KNHANES,2021,depressive_mood_experience,70+,all,13.6,1.1,percent,reported years only
+KNHANES,2023,depressive_mood_experience,70+,all,10.7,1.2,percent,reported years only
+KNHANES,2025,depressive_mood_experience,70+,all,6.5,1,percent,reported years only
